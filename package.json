@@ -1,0 +1,12 @@
+{
+  "name": "dar-client-services",
+  "version": "1.0.0",
+  "description": "DAR Batangas Client Services - client logbook, queue, request tracking and client satisfaction feedback",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "test": "node --no-warnings --test test/system.test.js"
+  },
+  "engines": { "node": ">=22.13.0" }
+}
